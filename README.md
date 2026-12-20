@@ -3,8 +3,12 @@
 Homebrew casks for the applications of [Metaebene Applications](https://apps.metaebene.me).
 
 ```sh
-brew install --cask metaebene/tap/moneypenny
+brew tap metaebene/tap
+brew trust metaebene/tap
+brew install --cask moneypenny
 ```
+
+Homebrew loads casks from a tap other than its own only once you trust it (`brew trust`).
 
 | Cask | Application |
 | --- | --- |
