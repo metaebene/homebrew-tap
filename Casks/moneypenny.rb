@@ -1,6 +1,6 @@
 cask "moneypenny" do
-  version "1.1.1"
-  sha256 "8ce05240228a335177e18a8616a412a425b2fb89c489b619757feeac4f5cd48e"
+  version "1.1.2"
+  sha256 "35b4539b8a42dc681c4544b80a30b59d3888538a2d7eab461e480651d1d660ce"
 
   url "https://apps.metaebene.me/dl/moneypenny/#{version}/Moneypenny-#{version}.dmg"
   name "Moneypenny"
